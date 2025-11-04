@@ -126,11 +126,12 @@
             // 
             // button_login_verContraseña
             // 
+            button_login_verContraseña.BackgroundImage = Modulo_ventas.Properties.Resources.Icon_eye_show;
+            button_login_verContraseña.BackgroundImageLayout = ImageLayout.Zoom;
             button_login_verContraseña.Location = new Point(360, 166);
             button_login_verContraseña.Name = "button_login_verContraseña";
-            button_login_verContraseña.Size = new Size(84, 23);
+            button_login_verContraseña.Size = new Size(45, 23);
             button_login_verContraseña.TabIndex = 9;
-            button_login_verContraseña.Text = "Ver";
             button_login_verContraseña.UseVisualStyleBackColor = true;
             button_login_verContraseña.Click += Button_login_verContraseña_Click;
             // 

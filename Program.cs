@@ -1,3 +1,4 @@
+using Modulo_ventas.clases;
 namespace Modulo_venas
 {
     internal static class Program
@@ -11,6 +12,7 @@ namespace Modulo_venas
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
+            User.CargarUsuarios();
             Application.Run(new forms.FormLogin());
         }
     }

@@ -1,4 +1,5 @@
-﻿namespace Modulo_venas.utilidades
+﻿using Modulo_ventas.Properties;
+namespace Modulo_venas.utilidades
 {
     public class Utilidades
     {
@@ -17,12 +18,14 @@
             if (!mostrar_contraseña)
             {
                 controlContraseña.PasswordChar = '\0';
-                buttonToggle.Text = "Ocultar";
+                buttonToggle.BackgroundImage = Resources.Icon_eye_hidden;
+                //buttonToggle.Text = "Ocultar";
             }
             else
             {
                 controlContraseña.PasswordChar = '•';
-                buttonToggle.Text = "Ver";
+                buttonToggle.BackgroundImage = Resources.Icon_eye_show;
+                //buttonToggle.Text = "Ver";
             }
         }
     }

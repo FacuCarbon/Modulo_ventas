@@ -1,4 +1,5 @@
 ﻿using Modulo_venas.utilidades;
+using Modulo_ventas.clases;
 
 namespace Modulo_venas.forms
 {
@@ -33,29 +34,29 @@ namespace Modulo_venas.forms
             Utilidades.ToggleContraseña(input_login_contraseña, button_login_verContraseña);
         }
 
-        private readonly string acceso_usuario = "ventas";
-        private readonly string acceso_contraseña = "ventas123";
+  
         private int intentos = 3;
 
         private void Button_login_ingresar_Click(object sender, EventArgs e)
         {
             string usuario = input_login_usuario.Text.Trim();
             string contraseña = input_login_contraseña.Text.Trim();
-
+           
             // Verificar si los campos estan vacios
             if (usuario.Length == 0 || contraseña.Length == 0)
             {
                 MessageBox.Show("Por favor, complete todos los campos.", "Campos incompletos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-
+    
             if (intentos > 0)
             {
-                if (usuario == acceso_usuario && contraseña == acceso_contraseña)
+                bool acceso_usuario = User.IniciarSesion(usuario, contraseña);
+                if (acceso_usuario)
                 {
                     MessageBox.Show("¡Ingreso exitoso!", "Bienvenido", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     new FormListado().Show();
-                    this.Hide();
+                    //this.Hide();
                 }
                 else
                 {

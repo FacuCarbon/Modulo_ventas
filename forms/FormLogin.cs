@@ -1,4 +1,4 @@
-﻿using Modulo_venas.utilidades;
+﻿using Modulo_ventas.utilidades;
 using Modulo_ventas.clases;
 
 namespace Modulo_venas.forms
@@ -51,12 +51,12 @@ namespace Modulo_venas.forms
     
             if (intentos > 0)
             {
-                bool acceso_usuario = User.IniciarSesion(usuario, contraseña);
+                bool acceso_usuario = UserManager.IniciarSesion(usuario, contraseña);
                 if (acceso_usuario)
                 {
                     MessageBox.Show("¡Ingreso exitoso!", "Bienvenido", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     new FormListado().Show();
-                    //this.Hide();
+                    this.Hide();
                 }
                 else
                 {

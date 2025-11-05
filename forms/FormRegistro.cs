@@ -7,7 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using Modulo_venas.utilidades;
+using Modulo_ventas.utilidades;
+using Modulo_ventas.clases;
 
 namespace Modulo_venas.forms
 {
@@ -20,6 +21,7 @@ namespace Modulo_venas.forms
 
         private void FormRegistro_Load(object sender, EventArgs e)
         {
+
             input_registro_contraseña.PasswordChar = '•';
             input_registro_confirmarContraseña.PasswordChar = '•';
         }
@@ -63,10 +65,16 @@ namespace Modulo_venas.forms
                 return;
             }
 
-
-            MessageBox.Show("¡Bienvenido al modulo ventas!", "Registro exitoso", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-            new FormListado().Show();
-            this.Hide();
+            bool usuario_registrado = UserManager.RegistrarUsuario(usuario, contraseña);
+            if (usuario_registrado)
+            {
+                MessageBox.Show("¡Bienvenido al modulo ventas!", "Registro exitoso", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                new FormListado().Show();
+                this.Hide();
+            } else
+            {
+                MessageBox.Show("Ocurrió un error al registrar el usuario. Intente de nuevo más tarde, o contacte con soporte.", "Error en el registro", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
     }
 }

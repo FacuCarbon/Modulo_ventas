@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button_registro_verContraseña = new Button();
             label1 = new Label();
             Link_registro_login = new LinkLabel();
             Button_registro_limpiar = new Button();
@@ -38,20 +37,11 @@
             label_registro_contraseña = new Label();
             label_registro_usuario = new Label();
             label_titulo_registro = new Label();
-            button_registro_verConfirmarContraseña = new Button();
             input_registro_confirmarContraseña = new TextBox();
             label_registro_confirmarContraseña = new Label();
+            button_registro_verContraseña = new Button();
+            button_registro_verConfirmarContraseña = new Button();
             SuspendLayout();
-            // 
-            // button_registro_verContraseña
-            // 
-            button_registro_verContraseña.Location = new Point(401, 174);
-            button_registro_verContraseña.Name = "button_registro_verContraseña";
-            button_registro_verContraseña.Size = new Size(84, 23);
-            button_registro_verContraseña.TabIndex = 19;
-            button_registro_verContraseña.Text = "Ver";
-            button_registro_verContraseña.UseVisualStyleBackColor = true;
-            button_registro_verContraseña.Click += button_registro_verContraseña_Click;
             // 
             // label1
             // 
@@ -137,16 +127,6 @@
             label_titulo_registro.TabIndex = 10;
             label_titulo_registro.Text = "¡Bienvenido!";
             // 
-            // button_registro_verConfirmarContraseña
-            // 
-            button_registro_verConfirmarContraseña.Location = new Point(401, 214);
-            button_registro_verConfirmarContraseña.Name = "button_registro_verConfirmarContraseña";
-            button_registro_verConfirmarContraseña.Size = new Size(84, 23);
-            button_registro_verConfirmarContraseña.TabIndex = 22;
-            button_registro_verConfirmarContraseña.Text = "Ver";
-            button_registro_verConfirmarContraseña.UseVisualStyleBackColor = true;
-            button_registro_verConfirmarContraseña.Click += button_registro_verConfirmarContraseña_Click;
-            // 
             // input_registro_confirmarContraseña
             // 
             input_registro_confirmarContraseña.Location = new Point(235, 214);
@@ -164,15 +144,37 @@
             label_registro_confirmarContraseña.TabIndex = 20;
             label_registro_confirmarContraseña.Text = "Confirmar contraseña";
             // 
+            // button_registro_verContraseña
+            // 
+            button_registro_verContraseña.BackgroundImage = Modulo_ventas.Properties.Resources.Icon_eye_show;
+            button_registro_verContraseña.BackgroundImageLayout = ImageLayout.Zoom;
+            button_registro_verContraseña.Location = new Point(401, 174);
+            button_registro_verContraseña.Name = "button_registro_verContraseña";
+            button_registro_verContraseña.Size = new Size(45, 23);
+            button_registro_verContraseña.TabIndex = 23;
+            button_registro_verContraseña.UseVisualStyleBackColor = true;
+            button_registro_verContraseña.Click += button_registro_verContraseña_Click;
+            // 
+            // button_registro_verConfirmarContraseña
+            // 
+            button_registro_verConfirmarContraseña.BackgroundImage = Modulo_ventas.Properties.Resources.Icon_eye_show;
+            button_registro_verConfirmarContraseña.BackgroundImageLayout = ImageLayout.Zoom;
+            button_registro_verConfirmarContraseña.Location = new Point(401, 214);
+            button_registro_verConfirmarContraseña.Name = "button_registro_verConfirmarContraseña";
+            button_registro_verConfirmarContraseña.Size = new Size(45, 23);
+            button_registro_verConfirmarContraseña.TabIndex = 24;
+            button_registro_verConfirmarContraseña.UseVisualStyleBackColor = true;
+            button_registro_verConfirmarContraseña.Click += button_registro_verConfirmarContraseña_Click;
+            // 
             // FormRegistro
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(544, 450);
             Controls.Add(button_registro_verConfirmarContraseña);
+            Controls.Add(button_registro_verContraseña);
             Controls.Add(input_registro_confirmarContraseña);
             Controls.Add(label_registro_confirmarContraseña);
-            Controls.Add(button_registro_verContraseña);
             Controls.Add(label1);
             Controls.Add(Link_registro_login);
             Controls.Add(Button_registro_limpiar);
@@ -191,8 +193,6 @@
         }
 
         #endregion
-
-        private Button button_registro_verContraseña;
         private Label label1;
         private LinkLabel Link_registro_login;
         private Button Button_registro_limpiar;
@@ -202,8 +202,9 @@
         private Label label_registro_contraseña;
         private Label label_registro_usuario;
         private Label label_titulo_registro;
-        private Button button_registro_verConfirmarContraseña;
         private TextBox input_registro_confirmarContraseña;
         private Label label_registro_confirmarContraseña;
+        private Button button_registro_verContraseña;
+        private Button button_registro_verConfirmarContraseña;
     }
 }

@@ -1,8 +1,20 @@
-﻿[
+[
   {
     "Id": 1,
     "Username": "admin",
     "Password": "admin123",
     "Role": "administrador"
+  },
+  {
+    "Id": 2,
+    "Username": "ventas",
+    "Password": "ventas123",
+    "Role": "empleado"
+  },
+  {
+    "Id": 3,
+    "Username": "pepe",
+    "Password": "pepe123",
+    "Role": "empleado"
   }
 ]

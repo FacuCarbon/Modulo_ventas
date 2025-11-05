@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Modulo_ventas.clases;
 
 namespace Modulo_venas.forms
 {
@@ -19,6 +20,7 @@ namespace Modulo_venas.forms
 
         private void Button_listado_cerrarSesion_Click(object sender, EventArgs e)
         {
+            UserManager.CerrarSesion();
             new FormLogin().Show();
             this.Hide();
         }

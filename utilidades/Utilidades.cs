@@ -1,5 +1,5 @@
 ﻿using Modulo_ventas.Properties;
-namespace Modulo_venas.utilidades
+namespace Modulo_ventas.utilidades
 {
     public class Utilidades
     {

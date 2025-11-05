@@ -12,7 +12,7 @@ namespace Modulo_venas
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            User.CargarUsuarios();
+            UserManager.CargarUsuarios();
             Application.Run(new forms.FormLogin());
         }
     }

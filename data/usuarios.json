@@ -16,5 +16,11 @@
     "Username": "pepe",
     "Password": "pepe123",
     "Role": "empleado"
+  },
+  {
+    "Id": 4,
+    "Username": "Meri",
+    "Password": "facuputete",
+    "Role": "empleado"
   }
 ]

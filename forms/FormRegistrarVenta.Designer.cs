@@ -28,12 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormRegistrarVenta));
             label1 = new Label();
             SuspendLayout();
             // 
             // label1
             // 
             label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.Location = new Point(80, 162);
             label1.Name = "label1";
@@ -45,8 +47,11 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackgroundImage = Modulo_ventas.Properties.Resources.Ventas;
+            BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(576, 450);
             Controls.Add(label1);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "FormRegistrarVenta";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Registrar venta";

@@ -34,21 +34,21 @@ namespace Modulo_venas.forms
             Utilidades.ToggleContraseña(input_login_contraseña, button_login_verContraseña);
         }
 
-  
+
         private int intentos = 3;
 
         private void Button_login_ingresar_Click(object sender, EventArgs e)
         {
             string usuario = input_login_usuario.Text.Trim();
             string contraseña = input_login_contraseña.Text.Trim();
-           
+
             // Verificar si los campos estan vacios
             if (usuario.Length == 0 || contraseña.Length == 0)
             {
                 MessageBox.Show("Por favor, complete todos los campos.", "Campos incompletos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-    
+
             if (intentos > 0)
             {
                 bool acceso_usuario = UserManager.IniciarSesion(usuario, contraseña);
@@ -70,6 +70,11 @@ namespace Modulo_venas.forms
                     }
                 }
             }
+        }
+
+        private void label_titulo_login_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

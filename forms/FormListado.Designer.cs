@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormListado));
             label1 = new Label();
             Button_listado_cerrarSesion = new Button();
             dataGridView1 = new DataGridView();
@@ -39,6 +40,7 @@
             // label1
             // 
             label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.Location = new Point(182, 50);
             label1.Name = "label1";
@@ -48,7 +50,7 @@
             // 
             // Button_listado_cerrarSesion
             // 
-            Button_listado_cerrarSesion.Location = new Point(10, 12);
+            Button_listado_cerrarSesion.Location = new Point(10, 29);
             Button_listado_cerrarSesion.Name = "Button_listado_cerrarSesion";
             Button_listado_cerrarSesion.Size = new Size(111, 32);
             Button_listado_cerrarSesion.TabIndex = 1;
@@ -81,7 +83,7 @@
             // 
             // Button_registrar_venta
             // 
-            Button_registrar_venta.Location = new Point(438, 12);
+            Button_registrar_venta.Location = new Point(438, 29);
             Button_registrar_venta.Name = "Button_registrar_venta";
             Button_registrar_venta.Size = new Size(111, 32);
             Button_registrar_venta.TabIndex = 4;
@@ -93,12 +95,15 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(561, 450);
+            BackgroundImage = Modulo_ventas.Properties.Resources.Ventas;
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(570, 466);
             Controls.Add(Button_registrar_venta);
             Controls.Add(label2);
             Controls.Add(dataGridView1);
             Controls.Add(Button_listado_cerrarSesion);
             Controls.Add(label1);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "FormListado";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Listado de ventas";

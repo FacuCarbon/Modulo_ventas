@@ -1,0 +1,107 @@
+﻿[
+  {
+    "Id": 1,
+    "Cuit": "20-14567891-3",
+    "RazonSocial": "Distribuidora Los Andes S.A.",
+    "Telefono": "381-4578123",
+    "Direccion": "Av. Belgrano 1250, Tucumán"
+  },
+  {
+    "Id": 2,
+    "Cuit": "27-30254987-1",
+    "RazonSocial": "Comercial El Sol SRL",
+    "Telefono": "011-4521769",
+    "Direccion": "Calle Mitre 900, Buenos Aires"
+  },
+  {
+    "Id": 3,
+    "Cuit": "30-12548769-9",
+    "RazonSocial": "Industrias Pampeanas S.A.",
+    "Telefono": "2954-423811",
+    "Direccion": "Ruta 5 Km 312, Santa Rosa"
+  },
+  {
+    "Id": 4,
+    "Cuit": "23-99872154-7",
+    "RazonSocial": "La Casa del Tornillo",
+    "Telefono": "341-6894512",
+    "Direccion": "Calle Córdoba 235, Rosario"
+  },
+  {
+    "Id": 5,
+    "Cuit": "20-87456312-2",
+    "RazonSocial": "Tecno Hogar SRL",
+    "Telefono": "379-4512369",
+    "Direccion": "Av. Libertad 2200, Corrientes"
+  },
+  {
+    "Id": 6,
+    "Cuit": "30-78546912-5",
+    "RazonSocial": "Plásticos del Norte",
+    "Telefono": "299-4125874",
+    "Direccion": "Ruta 22 Km 5, Neuquén"
+  },
+  {
+    "Id": 7,
+    "Cuit": "27-65897412-0",
+    "RazonSocial": "Maderas San Martín",
+    "Telefono": "376-4521897",
+    "Direccion": "Av. Uruguay 4300, Posadas"
+  },
+  {
+    "Id": 8,
+    "Cuit": "20-71234589-1",
+    "RazonSocial": "Ferretería Central",
+    "Telefono": "221-4678456",
+    "Direccion": "Calle 7 Nº 1423, La Plata"
+  },
+  {
+    "Id": 9,
+    "Cuit": "30-99874521-8",
+    "RazonSocial": "Proveedora Industrial Patagónica",
+    "Telefono": "294-4489321",
+    "Direccion": "Av. San Martín 1450, Bariloche"
+  },
+  {
+    "Id": 10,
+    "Cuit": "27-10254897-6",
+    "RazonSocial": "Lubricantes El Piston",
+    "Telefono": "387-4512030",
+    "Direccion": "Av. Güemes 812, Salta"
+  },
+  {
+    "Id": 11,
+    "Cuit": "20-74125896-3",
+    "RazonSocial": "Electro Delta S.A.",
+    "Telefono": "261-4823120",
+    "Direccion": "Calle San Martín 1320, Mendoza"
+  },
+  {
+    "Id": 12,
+    "Cuit": "23-36521487-5",
+    "RazonSocial": "Aceros y Metales del Sur",
+    "Telefono": "0291-4581274",
+    "Direccion": "Parque Industrial, Bahía Blanca"
+  },
+  {
+    "Id": 13,
+    "Cuit": "30-74123698-9",
+    "RazonSocial": "Papelería Río Grande",
+    "Telefono": "2964-424700",
+    "Direccion": "Av. San Martín 710, Río Grande"
+  },
+  {
+    "Id": 14,
+    "Cuit": "27-95175382-4",
+    "RazonSocial": "Agropecuaria Santa Rosa",
+    "Telefono": "2302-421500",
+    "Direccion": "Ruta 35 Km 270, La Pampa"
+  },
+  {
+    "Id": 15,
+    "Cuit": "20-84579123-0",
+    "RazonSocial": "Textiles del Plata",
+    "Telefono": "011-4789201",
+    "Direccion": "Calle Arenales 2100, Buenos Aires"
+  }
+]

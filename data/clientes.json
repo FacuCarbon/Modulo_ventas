@@ -1,0 +1,82 @@
+﻿[
+  {
+    "Id": 1,
+    "NombreCompleto": "Mariana López",
+    "Telefono": "11-4587-2310",
+    "Direccion": "Av. Corrientes 2450, Buenos Aires",
+    "Cuit": "27-35874126-5",
+    "RazonSocial": "López Servicios Gráficos"
+  },
+  {
+    "Id": 2,
+    "NombreCompleto": "Carlos Giménez",
+    "Telefono": "351-4728394",
+    "Direccion": "Bv. San Juan 890, Córdoba",
+    "Cuit": "20-12457893-4",
+    "RazonSocial": "Giménez Refrigeración"
+  },
+  {
+    "Id": 3,
+    "NombreCompleto": "Rocío Fernández",
+    "Telefono": "381-4512389",
+    "Direccion": "Av. Sarmiento 1320, San Miguel de Tucumán",
+    "Cuit": "27-78451236-1",
+    "RazonSocial": "Fernández Decoraciones"
+  },
+  {
+    "Id": 4,
+    "NombreCompleto": "Jorge Martínez",
+    "Telefono": "299-4321765",
+    "Direccion": "Calle Roca 550, Neuquén",
+    "Cuit": "20-95124786-2",
+    "RazonSocial": "Martínez Construcciones"
+  },
+  {
+    "Id": 5,
+    "NombreCompleto": "Lucía Romero",
+    "Telefono": "261-4512036",
+    "Direccion": "Av. San Martín 1825, Mendoza",
+    "Cuit": "27-36485219-7",
+    "RazonSocial": "Romero Estética & Spa"
+  },
+  {
+    "Id": 6,
+    "NombreCompleto": "Andrés Pereyra",
+    "Telefono": "381-4895032",
+    "Direccion": "Calle Las Heras 940, Tucumán",
+    "Cuit": "20-59847123-1",
+    "RazonSocial": "Pereyra Agroinsumos"
+  },
+  {
+    "Id": 7,
+    "NombreCompleto": "Valentina Díaz",
+    "Telefono": "379-4621045",
+    "Direccion": "Av. Libertad 3200, Corrientes",
+    "Cuit": "27-21548736-8",
+    "RazonSocial": "Díaz Boutique"
+  },
+  {
+    "Id": 8,
+    "NombreCompleto": "Federico Cabrera",
+    "Telefono": "341-4578902",
+    "Direccion": "Calle Pellegrini 1245, Rosario",
+    "Cuit": "20-65412398-0",
+    "RazonSocial": "Cabrera Iluminación"
+  },
+  {
+    "Id": 9,
+    "NombreCompleto": "Paula Sánchez",
+    "Telefono": "221-4785610",
+    "Direccion": "Calle 12 Nº 580, La Plata",
+    "Cuit": "27-87945612-3",
+    "RazonSocial": "Sánchez Eventos"
+  },
+  {
+    "Id": 10,
+    "NombreCompleto": "Gustavo Herrera",
+    "Telefono": "387-4651239",
+    "Direccion": "Av. Belgrano 920, Salta",
+    "Cuit": "20-74125639-9",
+    "RazonSocial": "Herrera Transporte SRL"
+  }
+]

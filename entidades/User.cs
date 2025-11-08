@@ -4,7 +4,7 @@ using System.IO;
 using System.Linq;
 
 
-namespace Modulo_ventas.clases
+namespace Modulo_ventas.entidades
 {
     internal class User
     {

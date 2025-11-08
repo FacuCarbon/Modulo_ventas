@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Modulo_ventas.clases
+namespace Modulo_ventas.entidades
 {
     internal class Product
     {

@@ -19,8 +19,8 @@ internal static class JsonStore
     {
         var path = Ruta(archivo);
         Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-        if (!File.Exists(path)) File.WriteAllText(path, "[]");
-        var json = File.ReadAllText(path);
+        string json = File.Exists(path) ? File.ReadAllText(path) : "[]";
+
         return JsonSerializer.Deserialize<List<T>>(json) ?? new List<T>();
     }
 

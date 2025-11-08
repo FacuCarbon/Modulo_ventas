@@ -1,0 +1,10 @@
+[
+  {
+    "NumeroVenta": 1,
+    "Fecha": "2025-11-08T17:55:29.9963777-03:00",
+    "Cantidad": 2,
+    "Precio": 11600,
+    "ClienteId": 1,
+    "CodigoProducto": 101
+  }
+]

@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using Modulo_ventas.utilidades;
-using Modulo_ventas.clases;
+using Modulo_ventas.servicios;
 
 namespace Modulo_venas.forms
 {
@@ -65,7 +65,7 @@ namespace Modulo_venas.forms
                 return;
             }
 
-            bool usuario_registrado = UserManager.RegistrarUsuario(usuario, contraseña);
+            bool usuario_registrado = ServicioUsuarios.RegistrarUsuario(usuario, contraseña);
             if (usuario_registrado)
             {
                 MessageBox.Show("¡Bienvenido al modulo ventas!", "Registro exitoso", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);

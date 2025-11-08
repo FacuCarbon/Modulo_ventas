@@ -1,5 +1,5 @@
 ﻿using Modulo_ventas.utilidades;
-using Modulo_ventas.clases;
+using Modulo_ventas.servicios;
 
 namespace Modulo_venas.forms
 {
@@ -51,7 +51,7 @@ namespace Modulo_venas.forms
 
             if (intentos > 0)
             {
-                bool acceso_usuario = UserManager.IniciarSesion(usuario, contraseña);
+                bool acceso_usuario = ServicioUsuarios.IniciarSesion(usuario, contraseña);
                 if (acceso_usuario)
                 {
                     MessageBox.Show("¡Ingreso exitoso!", "Bienvenido", MessageBoxButtons.OK, MessageBoxIcon.Information);

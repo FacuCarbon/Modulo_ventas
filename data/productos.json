@@ -1,0 +1,122 @@
+[
+  {
+    "Codigo": 101,
+    "Descripcion": "Martillo carpintero 16oz",
+    "Precio": 5800,
+    "Costo": 3900,
+    "Stock": 46,
+    "IdProveedor": 4
+  },
+  {
+    "Codigo": 102,
+    "Descripcion": "Destornillador Philips N\u00B02",
+    "Precio": 2100,
+    "Costo": 1300,
+    "Stock": 120,
+    "IdProveedor": 4
+  },
+  {
+    "Codigo": 103,
+    "Descripcion": "Aceite lubricante 20W50 1L",
+    "Precio": 6700,
+    "Costo": 5200,
+    "Stock": 65,
+    "IdProveedor": 10
+  },
+  {
+    "Codigo": 104,
+    "Descripcion": "Cable el\u00E9ctrico 2x1.5mm 10m",
+    "Precio": 8900,
+    "Costo": 6500,
+    "Stock": 35,
+    "IdProveedor": 11
+  },
+  {
+    "Codigo": 105,
+    "Descripcion": "Tornillos para madera 5x30mm caja 100u",
+    "Precio": 2500,
+    "Costo": 1700,
+    "Stock": 200,
+    "IdProveedor": 4
+  },
+  {
+    "Codigo": 106,
+    "Descripcion": "Plancha MDF 1.83x2.44m 15mm",
+    "Precio": 13500,
+    "Costo": 10400,
+    "Stock": 15,
+    "IdProveedor": 7
+  },
+  {
+    "Codigo": 107,
+    "Descripcion": "Bid\u00F3n de pintura l\u00E1tex blanca 20L",
+    "Precio": 24500,
+    "Costo": 17800,
+    "Stock": 22,
+    "IdProveedor": 2
+  },
+  {
+    "Codigo": 108,
+    "Descripcion": "Caja de clavos 2 pulgadas 500g",
+    "Precio": 3100,
+    "Costo": 1900,
+    "Stock": 70,
+    "IdProveedor": 4
+  },
+  {
+    "Codigo": 109,
+    "Descripcion": "Mesa plegable pl\u00E1stica 1.80m",
+    "Precio": 29900,
+    "Costo": 21200,
+    "Stock": 12,
+    "IdProveedor": 6
+  },
+  {
+    "Codigo": 110,
+    "Descripcion": "Toalla de ba\u00F1o premium",
+    "Precio": 5600,
+    "Costo": 3400,
+    "Stock": 80,
+    "IdProveedor": 15
+  },
+  {
+    "Codigo": 111,
+    "Descripcion": "L\u00E1mpara LED 12W fr\u00EDa",
+    "Precio": 3200,
+    "Costo": 2100,
+    "Stock": 95,
+    "IdProveedor": 11
+  },
+  {
+    "Codigo": 112,
+    "Descripcion": "Resma de papel A4 500 hojas",
+    "Precio": 4800,
+    "Costo": 3300,
+    "Stock": 60,
+    "IdProveedor": 13
+  },
+  {
+    "Codigo": 113,
+    "Descripcion": "Bolsa de cemento Portland 50kg",
+    "Precio": 13200,
+    "Costo": 10200,
+    "Stock": 45,
+    "IdProveedor": 12
+  },
+  {
+    "Codigo": 114,
+    "Descripcion": "Pala ancha de acero templado",
+    "Precio": 8700,
+    "Costo": 6200,
+    "Stock": 28,
+    "IdProveedor": 14
+  },
+  {
+    "Codigo": 115,
+    "Descripcion": "Taza cer\u00E1mica blanca 350ml",
+    "Precio": 2300,
+    "Costo": 1500,
+    "Stock": 150,
+    "IdProveedor": 1
+  }
+]

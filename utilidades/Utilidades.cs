@@ -1,4 +1,5 @@
 ﻿using Modulo_ventas.Properties;
+
 namespace Modulo_ventas.utilidades
 {
     public class Utilidades
@@ -7,8 +8,16 @@ namespace Modulo_ventas.utilidades
         {
             foreach (Control control in parent.Controls)
             {
-                if (control is TextBox textbox)
-                    textbox.Clear();
+                switch (control)
+                {
+                    case TextBox textBox:
+                        textBox.Clear();
+                        break;
+
+                    case ComboBox comboBox:
+                        comboBox.SelectedIndex = -1;
+                        break;
+                }
             }
         }
 
@@ -19,13 +28,11 @@ namespace Modulo_ventas.utilidades
             {
                 controlContraseña.PasswordChar = '\0';
                 buttonToggle.BackgroundImage = Resources.Icon_eye_hidden;
-                //buttonToggle.Text = "Ocultar";
             }
             else
             {
                 controlContraseña.PasswordChar = '•';
                 buttonToggle.BackgroundImage = Resources.Icon_eye_show;
-                //buttonToggle.Text = "Ver";
             }
         }
     }

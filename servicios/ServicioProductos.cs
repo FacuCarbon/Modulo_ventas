@@ -21,5 +21,18 @@ namespace Modulo_ventas.servicios
         {
             return productos;
         }
+
+        public static (bool status, Product? producto, string? error) ObtenerProductoPorCodigo(int codigo)
+        {
+            Product? producto = productos.Find((p) => p.Codigo == codigo);
+            if (producto is null)
+            {
+                return (false, null, "Producto no encontrado");
+            }
+            else
+            {
+                return (true, producto, null);
+            }
+        }
     }
 }

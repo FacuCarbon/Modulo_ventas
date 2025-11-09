@@ -17,7 +17,7 @@ namespace Modulo_venas
             ServicioProductos.CargarProductos();
             ServicioVentas.CargarVentas();
             //Application.Run(new forms.FormLogin());
-            Application.Run(new forms.FormRegistrarVenta());
+            Application.Run(new forms.FormListado());
         }
     }
 }

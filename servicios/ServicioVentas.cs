@@ -55,4 +55,33 @@ internal static class ServicioVentas
             return (false, $"Error registrando venta: {ex.Message}", null);
         }
     }
+
+    public static List<DetalleVenta> ListadoVentas(string? query)
+    {
+        var listado = ventas.Select(v => new DetalleVenta
+        {
+            NumeroVenta = v.NumeroVenta,
+            Fecha = v.Fecha,
+            Cantidad = v.Cantidad,
+            Precio = v.Precio,
+            ClienteId = v.ClienteId,
+            CodigoProducto = v.CodigoProducto,
+            ClienteNombre = ServicioClientes.ObtenerClientePorId(v.ClienteId).cliente?.NombreCompleto,
+            ProductoDescripcion = ServicioProductos.ObtenerProductoPorCodigo(v.CodigoProducto).producto?.Descripcion
+        }).ToList();
+
+        if (query is null)
+        {
+            return listado;
+        }
+        else
+        {
+            query = query.ToLower();
+            return listado.Where(v =>
+                v.ClienteNombre?.ToLower().Contains(query) == true ||
+                v.ProductoDescripcion?.ToLower().Contains(query) == true ||
+                v.NumeroVenta.ToString().Contains(query)
+            ).ToList();
+        }
+    }
 }

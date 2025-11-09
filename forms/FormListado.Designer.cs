@@ -31,10 +31,10 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormListado));
             label1 = new Label();
             Button_listado_cerrarSesion = new Button();
-            dataGridView1 = new DataGridView();
-            label2 = new Label();
+            dataGrid_ventas = new DataGridView();
             Button_registrar_venta = new Button();
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            input_search_venta = new TextBox();
+            ((System.ComponentModel.ISupportInitialize)dataGrid_ventas).BeginInit();
             SuspendLayout();
             // 
             // label1
@@ -42,7 +42,7 @@
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(182, 50);
+            label1.Location = new Point(269, 26);
             label1.Name = "label1";
             label1.Size = new Size(183, 30);
             label1.TabIndex = 0;
@@ -58,32 +58,22 @@
             Button_listado_cerrarSesion.UseVisualStyleBackColor = true;
             Button_listado_cerrarSesion.Click += Button_listado_cerrarSesion_Click;
             // 
-            // dataGridView1
+            // dataGrid_ventas
             // 
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AllowUserToDeleteRows = false;
-            dataGridView1.AllowUserToOrderColumns = true;
-            dataGridView1.BackgroundColor = Color.White;
-            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(10, 93);
-            dataGridView1.Name = "dataGridView1";
-            dataGridView1.ReadOnly = true;
-            dataGridView1.Size = new Size(539, 345);
-            dataGridView1.TabIndex = 2;
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(156, 228);
-            label2.Name = "label2";
-            label2.Size = new Size(246, 20);
-            label2.TabIndex = 3;
-            label2.Text = "Próximamente listado de ventas...";
+            dataGrid_ventas.AllowUserToAddRows = false;
+            dataGrid_ventas.AllowUserToDeleteRows = false;
+            dataGrid_ventas.AllowUserToOrderColumns = true;
+            dataGrid_ventas.BackgroundColor = Color.White;
+            dataGrid_ventas.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGrid_ventas.Location = new Point(10, 142);
+            dataGrid_ventas.Name = "dataGrid_ventas";
+            dataGrid_ventas.ReadOnly = true;
+            dataGrid_ventas.Size = new Size(683, 296);
+            dataGrid_ventas.TabIndex = 2;
             // 
             // Button_registrar_venta
             // 
-            Button_registrar_venta.Location = new Point(438, 29);
+            Button_registrar_venta.Location = new Point(582, 26);
             Button_registrar_venta.Name = "Button_registrar_venta";
             Button_registrar_venta.Size = new Size(111, 32);
             Button_registrar_venta.TabIndex = 4;
@@ -91,23 +81,33 @@
             Button_registrar_venta.UseVisualStyleBackColor = true;
             Button_registrar_venta.Click += Button_registrar_venta_Click;
             // 
+            // input_search_venta
+            // 
+            input_search_venta.Location = new Point(190, 102);
+            input_search_venta.Name = "input_search_venta";
+            input_search_venta.PlaceholderText = "Buscar...";
+            input_search_venta.Size = new Size(328, 23);
+            input_search_venta.TabIndex = 5;
+            input_search_venta.TextChanged += Input_search;
+            // 
             // FormListado
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImage = Modulo_ventas.Properties.Resources.Ventas;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(570, 466);
+            ClientSize = new Size(705, 466);
+            Controls.Add(input_search_venta);
             Controls.Add(Button_registrar_venta);
-            Controls.Add(label2);
-            Controls.Add(dataGridView1);
+            Controls.Add(dataGrid_ventas);
             Controls.Add(Button_listado_cerrarSesion);
             Controls.Add(label1);
             Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "FormListado";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Listado de ventas";
-            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            Load += FormListado_Load;
+            ((System.ComponentModel.ISupportInitialize)dataGrid_ventas).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -116,8 +116,8 @@
 
         private Label label1;
         private Button Button_listado_cerrarSesion;
-        private DataGridView dataGridView1;
-        private Label label2;
+        private DataGridView dataGrid_ventas;
         private Button Button_registrar_venta;
+        private TextBox input_search_venta;
     }
 }

@@ -21,5 +21,18 @@ namespace Modulo_ventas.servicios
         {
             return clientes;
         }
+
+        public static (bool status, Client? cliente, string? error) ObtenerClientePorId(int id)
+        {
+            Client? cliente = clientes.Find((c) => c.Id == id);
+            if (cliente is null)
+            {
+                return (false, null, "Cliente no encontrado");
+            }
+            else
+            {
+                return (true, cliente, null);
+            }
+        }
     }
 }

@@ -22,16 +22,16 @@ namespace Modulo_ventas.servicios
             return clientes;
         }
 
-        public static (bool status, Client? cliente, string? error) ObtenerClientePorId(int id)
+        public static GenericResponse<Client> ObtenerClientePorId(int id)
         {
             Client? cliente = clientes.Find((c) => c.Id == id);
             if (cliente is null)
             {
-                return (false, null, "Cliente no encontrado");
+                return GenericResponse<Client>.Fail("Cliente no encontrado");
             }
             else
             {
-                return (true, cliente, null);
+                return GenericResponse<Client>.Ok(cliente);
             }
         }
     }

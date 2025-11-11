@@ -11,6 +11,7 @@ namespace Modulo_venas.forms
             InitializeComponent();
         }
 
+        public event Action? VentaRegistrada;
         private List<Client> clientes = ServicioClientes.ListadoClientes();
         private List<Product> productos = ServicioProductos.ListadoProductos();
 
@@ -100,15 +101,17 @@ namespace Modulo_venas.forms
                 return;
             }
 
-            var (status, error, venta) = ServicioVentas.RegistrarVenta(cliente.Id, producto.Codigo, cantidad.Value);
-            if (status)
+            var response = ServicioVentas.RegistrarVenta(cliente.Id, producto.Codigo, cantidad.Value);
+             
+            if (response.Status)
             {
-                MessageBox.Show($"Venta registrada con éxito. Número de venta: {venta!.NumeroVenta}", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show($"Venta registrada con éxito. Número de venta: {response?.Data?.NumeroVenta}", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                VentaRegistrada?.Invoke();
                 Utilidades.LimpiarControles(this);
             }
             else
             {
-                MessageBox.Show(error ?? "Error desconocido al registrar la venta.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(response?.Message ?? "Error desconocido al registrar la venta.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

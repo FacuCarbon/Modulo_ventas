@@ -22,16 +22,18 @@ namespace Modulo_ventas.servicios
             return productos;
         }
 
-        public static (bool status, Product? producto, string? error) ObtenerProductoPorCodigo(int codigo)
+        public static GenericResponse<Product> ObtenerProductoPorCodigo(int codigo)
         {
             Product? producto = productos.Find((p) => p.Codigo == codigo);
             if (producto is null)
             {
-                return (false, null, "Producto no encontrado");
+                return GenericResponse<Product>.Fail("Producto no encontrado");
+               
             }
             else
             {
-                return (true, producto, null);
+                return GenericResponse<Product>.Ok(producto);
+             
             }
         }
     }

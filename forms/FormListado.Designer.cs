@@ -61,7 +61,6 @@
             // dataGrid_ventas
             // 
             dataGrid_ventas.AllowUserToAddRows = false;
-            dataGrid_ventas.AllowUserToDeleteRows = false;
             dataGrid_ventas.AllowUserToOrderColumns = true;
             dataGrid_ventas.BackgroundColor = Color.White;
             dataGrid_ventas.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
@@ -70,6 +69,7 @@
             dataGrid_ventas.ReadOnly = true;
             dataGrid_ventas.Size = new Size(683, 296);
             dataGrid_ventas.TabIndex = 2;
+            dataGrid_ventas.CellContentClick += CeldaPresionada;
             // 
             // Button_registrar_venta
             // 

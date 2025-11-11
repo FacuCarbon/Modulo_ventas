@@ -44,7 +44,7 @@
     "Descripcion": "Plancha MDF 1.83x2.44m 15mm",
     "Precio": 13500,
     "Costo": 10400,
-    "Stock": 15,
+    "Stock": 14,
     "IdProveedor": 7
   },
   {
@@ -68,7 +68,7 @@
     "Descripcion": "Mesa plegable pl\u00E1stica 1.80m",
     "Precio": 29900,
     "Costo": 21200,
-    "Stock": 12,
+    "Stock": 10,
     "IdProveedor": 6
   },
   {
@@ -76,7 +76,7 @@
     "Descripcion": "Toalla de ba\u00F1o premium",
     "Precio": 5600,
     "Costo": 3400,
-    "Stock": 80,
+    "Stock": 70,
     "IdProveedor": 15
   },
   {
@@ -108,7 +108,7 @@
     "Descripcion": "Pala ancha de acero templado",
     "Precio": 8700,
     "Costo": 6200,
-    "Stock": 28,
+    "Stock": 25,
     "IdProveedor": 14
   },
   {

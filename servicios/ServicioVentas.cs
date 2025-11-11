@@ -13,7 +13,7 @@ internal static class ServicioVentas
         return ventas;
     }
 
-    public static (bool status, string? error, Venta? venta) RegistrarVenta(int idCliente, int codigoProducto, int cantidad)
+    public static GenericResponse<Venta> RegistrarVenta(int idCliente, int codigoProducto, int cantidad)
     {
         try
         {
@@ -24,14 +24,16 @@ internal static class ServicioVentas
             Client? clienteExistente = clientes.Find(c => c.Id == idCliente);
 
             if (productoExistente is null)
-                return (false, "El producto no existe.", null);
+                return GenericResponse<Venta>.Fail("El producto no existe.");
+
             if (clienteExistente is null)
-                return (false, "El cliente no existe.", null);
+                return GenericResponse<Venta>.Fail("El cliente no existe.");
             if (cantidad <= 0)
-                return (false, "La cantidad debe ser mayor a 0.", null);
+
+                return GenericResponse<Venta>.Fail("La cantidad debe ser mayor a 0.");
 
             if (productoExistente.Stock < cantidad)
-                return (false, "No hay stock suficiente para completar la venta.", null);
+                return GenericResponse<Venta>.Fail("No hay stock suficiente para completar la venta.");
 
             Venta nuevaVenta = new()
             {
@@ -48,11 +50,11 @@ internal static class ServicioVentas
             ventas.Add(nuevaVenta);
             JsonStore.Guardar(productos, "productos.json");
             JsonStore.Guardar(ventas, "ventas.json");
-            return (true, null, nuevaVenta);
+            return GenericResponse<Venta>.Ok(nuevaVenta);
         }
         catch (Exception ex)
         {
-            return (false, $"Error registrando venta: {ex.Message}", null);
+            return GenericResponse<Venta>.Fail($"Error registrando venta: {ex.Message}");
         }
     }
 
@@ -66,8 +68,8 @@ internal static class ServicioVentas
             Precio = v.Precio,
             ClienteId = v.ClienteId,
             CodigoProducto = v.CodigoProducto,
-            ClienteNombre = ServicioClientes.ObtenerClientePorId(v.ClienteId).cliente?.NombreCompleto,
-            ProductoDescripcion = ServicioProductos.ObtenerProductoPorCodigo(v.CodigoProducto).producto?.Descripcion
+            ClienteNombre = ServicioClientes.ObtenerClientePorId(v.ClienteId)?.Data?.NombreCompleto,
+            ProductoDescripcion = ServicioProductos.ObtenerProductoPorCodigo(v.CodigoProducto).Data?.Descripcion
         }).ToList();
 
         if (query is null)
@@ -82,6 +84,47 @@ internal static class ServicioVentas
                 v.ProductoDescripcion?.ToLower().Contains(query) == true ||
                 v.NumeroVenta.ToString().Contains(query)
             ).ToList();
+        }
+    }
+
+    public static GenericResponse<Venta> EliminarVenta(int numeroVenta)
+    {
+        try
+        {
+            Venta? ventaExistente = ventas.Find(v => v.NumeroVenta == numeroVenta);
+            if (ventaExistente is null)
+                return GenericResponse<Venta>.Fail("La venta no existe.");
+
+            ventas.Remove(ventaExistente);
+            JsonStore.Guardar(ventas, "ventas.json");
+            return GenericResponse<Venta>.Ok(ventaExistente);
+        }
+        catch (Exception ex)
+        {
+            return GenericResponse<Venta>.Fail($"Error eliminando venta: {ex.Message}");
+        }
+    }
+
+    public static GenericResponse<Venta> ActualizarVenta(Venta venta)
+    {
+        try
+        {
+            Venta? ventaExistente = ventas.Find(v => v.NumeroVenta == venta.NumeroVenta);
+            if (ventaExistente is null)
+                return GenericResponse<Venta>.Fail("La venta no existe.");
+
+            ventaExistente.NumeroVenta = ventaExistente.NumeroVenta;
+            ventaExistente.Fecha = venta.Fecha;
+            ventaExistente.Cantidad = venta.Cantidad;
+            ventaExistente.Precio = venta.Precio;
+            ventaExistente.ClienteId = venta.ClienteId;
+            ventaExistente.CodigoProducto = venta.CodigoProducto;
+            JsonStore.Guardar(ventas, "ventas.json");
+            return GenericResponse<Venta>.Ok(ventaExistente);
+        }
+        catch (Exception ex)
+        {
+            return GenericResponse<Venta>.Fail($"Error actualizando venta: {ex.Message}");
         }
     }
 }

@@ -1,10 +1,26 @@
 [
   {
     "NumeroVenta": 1,
-    "Fecha": "2025-11-08T17:55:29.9963777-03:00",
-    "Cantidad": 2,
-    "Precio": 11600,
-    "ClienteId": 1,
-    "CodigoProducto": 101
+    "Fecha": "2025-11-11T14:50:42.5211225-03:00",
+    "Cantidad": 10,
+    "Precio": 56000,
+    "ClienteId": 4,
+    "CodigoProducto": 110
+  },
+  {
+    "NumeroVenta": 2,
+    "Fecha": "2025-11-11T14:58:56.8140259-03:00",
+    "Cantidad": 3,
+    "Precio": 26100,
+    "ClienteId": 8,
+    "CodigoProducto": 114
+  },
+  {
+    "NumeroVenta": 3,
+    "Fecha": "2025-11-11T14:59:12.4436084-03:00",
+    "Cantidad": 1,
+    "Precio": 13500,
+    "ClienteId": 6,
+    "CodigoProducto": 106
   }
 ]

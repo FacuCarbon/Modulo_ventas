@@ -22,5 +22,13 @@
     "Precio": 13500,
     "ClienteId": 6,
     "CodigoProducto": 106
+  },
+  {
+    "NumeroVenta": 4,
+    "Fecha": "2025-11-13T12:38:30.3894389-03:00",
+    "Cantidad": 4,
+    "Precio": 12800,
+    "ClienteId": 5,
+    "CodigoProducto": 111
   }
 ]

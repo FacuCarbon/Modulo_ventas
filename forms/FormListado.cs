@@ -113,7 +113,14 @@ namespace Modulo_venas.forms
         private void Input_search(object sender, EventArgs e)
         {
             string query = input_search_venta.Text.Trim();
-            CargarVentas(query);
+            if (query.Length >=3)
+            {
+                CargarVentas(query);
+            }
+            else
+            {
+                CargarVentas(null);
+            }
         }
 
         private void CeldaPresionada(object sender, DataGridViewCellEventArgs e)

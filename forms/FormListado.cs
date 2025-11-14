@@ -1,15 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-using Modulo_ventas.servicios;
-using Modulo_ventas.entidades;
+﻿using Modulo_ventas.entidades;
 using Modulo_ventas.Properties;
+using Modulo_ventas.servicios;
 
 namespace Modulo_venas.forms
 {
@@ -24,6 +15,16 @@ namespace Modulo_venas.forms
         private void FormListado_Load(object sender, EventArgs e)
         {
             CargarVentas(null);
+            User? usuario = ServicioUsuarios.UsuarioLogeado;
+            if (usuario is not null)
+            {
+                string username = usuario.Username;
+                string role = usuario.Role;
+
+                string usernameCapitalizado = char.ToUpper(username[0]) + username.Substring(1);
+
+                label_username.Text = $"{usernameCapitalizado} - {role}";
+            }
             dataGrid_ventas.Paint += dataGrid_ventas_Paint;
         }
 
@@ -37,7 +38,8 @@ namespace Modulo_venas.forms
 
             // Mantener los botones a los bordes
             Button_listado_cerrarSesion.Left = 20;
-            Button_registrar_venta.Left = this.ClientSize.Width - Button_registrar_venta.Width - 20;
+            label_username.Left = 20;
+            Button_registrar_venta.Left = this.ClientSize.Width - Button_registrar_venta.Width - 40;
         }
 
         private void dataGrid_ventas_Paint(object? sender, PaintEventArgs e)
@@ -46,21 +48,22 @@ namespace Modulo_venas.forms
             {
                 string query = input_search_venta.Text.Trim();
                 string mensaje;
-                if(query.Length == 0)
+                if (query.Length == 0)
                 {
                     mensaje = "Todavía no hay ventas registradas.";
-                } else
+                }
+                else
                 {
                     mensaje = $"No se encontraron resultados para '{query}'";
                 }
-                    using (Font font = new Font("Segoe UI", 12, FontStyle.Italic))
-                    using (SolidBrush brush = new SolidBrush(Color.Gray))
-                    {
-                        SizeF textSize = e.Graphics.MeasureString(mensaje, font);
-                        float x = (dataGrid_ventas.Width - textSize.Width) / 2;
-                        float y = (dataGrid_ventas.Height - textSize.Height) / 2;
-                        e.Graphics.DrawString(mensaje, font, brush, x, y);
-                    }
+                using (Font font = new Font("Segoe UI", 12, FontStyle.Italic))
+                using (SolidBrush brush = new SolidBrush(Color.Gray))
+                {
+                    SizeF textSize = e.Graphics.MeasureString(mensaje, font);
+                    float x = (dataGrid_ventas.Width - textSize.Width) / 2;
+                    float y = (dataGrid_ventas.Height - textSize.Height) / 2;
+                    e.Graphics.DrawString(mensaje, font, brush, x, y);
+                }
             }
         }
 
@@ -90,6 +93,7 @@ namespace Modulo_venas.forms
             dataGrid_ventas.Columns["ProductoDescripcion"].HeaderText = "Producto";
             dataGrid_ventas.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGrid_ventas.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            panel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             //
 
             if (!dataGrid_ventas.Columns.Contains("BotonEliminarVenta"))
@@ -101,7 +105,6 @@ namespace Modulo_venas.forms
                     Image = Resources.Icon_trash,
                     ImageLayout = DataGridViewImageCellLayout.Zoom,
                     ToolTipText = "Eliminar venta"
-                     
                 };
                 colEliminar.Width = 25;
                 colEliminar.DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
@@ -113,7 +116,7 @@ namespace Modulo_venas.forms
         private void Input_search(object sender, EventArgs e)
         {
             string query = input_search_venta.Text.Trim();
-            if (query.Length >=3)
+            if (query.Length >= 3)
             {
                 CargarVentas(query);
             }

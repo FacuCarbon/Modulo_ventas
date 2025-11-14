@@ -38,6 +38,7 @@
             Button_registrar_venta = new Button();
             input_search_venta = new TextBox();
             panel1 = new Panel();
+            label_username = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGrid_ventas).BeginInit();
             panel1.SuspendLayout();
             SuspendLayout();
@@ -59,7 +60,7 @@
             Button_listado_cerrarSesion.FlatAppearance.BorderSize = 0;
             Button_listado_cerrarSesion.FlatStyle = FlatStyle.Flat;
             Button_listado_cerrarSesion.ForeColor = Color.White;
-            Button_listado_cerrarSesion.Location = new Point(30, 22);
+            Button_listado_cerrarSesion.Location = new Point(28, 44);
             Button_listado_cerrarSesion.Name = "Button_listado_cerrarSesion";
             Button_listado_cerrarSesion.Padding = new Padding(5);
             Button_listado_cerrarSesion.Size = new Size(111, 32);
@@ -108,7 +109,7 @@
             Button_registrar_venta.FlatAppearance.BorderSize = 0;
             Button_registrar_venta.FlatStyle = FlatStyle.Flat;
             Button_registrar_venta.ForeColor = Color.DarkGreen;
-            Button_registrar_venta.Location = new Point(544, 22);
+            Button_registrar_venta.Location = new Point(553, 44);
             Button_registrar_venta.Name = "Button_registrar_venta";
             Button_registrar_venta.Padding = new Padding(5);
             Button_registrar_venta.Size = new Size(111, 32);
@@ -131,6 +132,7 @@
             // 
             panel1.BackColor = Color.WhiteSmoke;
             panel1.BorderStyle = BorderStyle.FixedSingle;
+            panel1.Controls.Add(label_username);
             panel1.Controls.Add(dataGrid_ventas);
             panel1.Controls.Add(input_search_venta);
             panel1.Controls.Add(label1);
@@ -140,6 +142,15 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(701, 460);
             panel1.TabIndex = 6;
+            // 
+            // label_username
+            // 
+            label_username.AutoSize = true;
+            label_username.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label_username.Location = new Point(25, 13);
+            label_username.Name = "label_username";
+            label_username.Size = new Size(0, 15);
+            label_username.TabIndex = 6;
             // 
             // FormListado
             // 
@@ -170,5 +181,6 @@
         private Button Button_registrar_venta;
         private TextBox input_search_venta;
         private Panel panel1;
+        private Label label_username;
     }
 }

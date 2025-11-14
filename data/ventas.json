@@ -25,10 +25,10 @@
   },
   {
     "NumeroVenta": 4,
-    "Fecha": "2025-11-13T12:38:30.3894389-03:00",
-    "Cantidad": 4,
-    "Precio": 12800,
-    "ClienteId": 5,
-    "CodigoProducto": 111
+    "Fecha": "2025-11-14T12:17:53.2852717-03:00",
+    "Cantidad": 3,
+    "Precio": 6900,
+    "ClienteId": 10,
+    "CodigoProducto": 115
   }
 ]

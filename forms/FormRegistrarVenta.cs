@@ -82,6 +82,8 @@ namespace Modulo_venas.forms
         private void Button_limpiar_campos_Click(object sender, EventArgs e)
         {
             Utilidades.LimpiarControles(this);
+            select_clientes.Text = "Seleccione un cliente";
+            select_productos.Text = "Seleccione un producto";
         }
 
         private void Button_registrar_venta_Click(object sender, EventArgs e)

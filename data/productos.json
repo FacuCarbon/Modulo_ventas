@@ -84,7 +84,7 @@
     "Descripcion": "L\u00E1mpara LED 12W fr\u00EDa",
     "Precio": 3200,
     "Costo": 2100,
-    "Stock": 95,
+    "Stock": 91,
     "IdProveedor": 11
   },
   {
@@ -116,7 +116,7 @@
     "Descripcion": "Taza cer\u00E1mica blanca 350ml",
     "Precio": 2300,
     "Costo": 1500,
-    "Stock": 150,
+    "Stock": 147,
     "IdProveedor": 1
   }
 ]

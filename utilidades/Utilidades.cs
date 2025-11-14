@@ -16,7 +16,13 @@ namespace Modulo_ventas.utilidades
 
                     case ComboBox comboBox:
                         comboBox.SelectedIndex = -1;
+                        comboBox.Text = string.Empty;
                         break;
+                }
+
+                if (control.HasChildren)
+                {
+                    LimpiarControles(control);
                 }
             }
         }

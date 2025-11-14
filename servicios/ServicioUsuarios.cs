@@ -43,6 +43,7 @@ internal static class ServicioUsuarios
             };
 
             usuarios.Add(nuevo);
+            UsuarioLogeado = nuevo;
 
             var ok = GuardarUsuarios();
 
